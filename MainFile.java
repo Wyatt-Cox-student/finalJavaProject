@@ -1,0 +1,9 @@
+// Wyatt Cox
+
+public class MainFile
+{
+    public static void main(String[] args) 
+    {
+        
+    }
+}
